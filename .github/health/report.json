@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/bangla-fake-news-xai",
     "url": "https://github.com/TasnimPuc/bangla-fake-news-xai",
-    "generated": "2026-12-14T05:11Z",
+    "generated": "2026-12-21T04:17Z",
     "window_days": 90,
     "description": "Explainable Bangla fake-news detection: BanglaBERT with focal loss on BanFakeNews + BanFakeNews-2.0 (deduplicated, leakage-free), evaluated on the independent test set, with SHAP word-level explanations and a Streamlit demo.",
     "topics": [
@@ -22,10 +22,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-26T04:17:42Z",
-    "pushed": "2026-12-07T04:41:55Z",
-    "days_since_push": 7.02,
-    "commits_window": 9,
-    "commits_year": 9,
+    "pushed": "2026-12-14T05:11:57Z",
+    "days_since_push": 6.96,
+    "commits_window": 10,
+    "commits_year": 10,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -56,8 +56,8 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 9,
-    "ci_success_rate": 0.444,
+    "ci_runs": 10,
+    "ci_success_rate": 0.5,
     "releases": 0,
     "last_release": null,
     "days_since_release": null,
@@ -69,7 +69,7 @@
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 20.9,
+        "score": 21.2,
         "max": 25
       },
       "community": {
@@ -81,7 +81,7 @@
         "max": 20
       },
       "ci": {
-        "score": 8.7,
+        "score": 9.0,
         "max": 15
       },
       "releases": {
@@ -96,7 +96,11 @@
     "findings": [
       {
         "severity": "medium",
-        "text": "CI success rate on default branch only 44%."
+        "text": "CI success rate on default branch only 50%."
+      },
+      {
+        "severity": "medium",
+        "text": "Bus factor 1: one person made most commits this year."
       },
       {
         "severity": "low",

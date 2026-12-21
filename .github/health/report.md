@@ -2,20 +2,21 @@
 
 **Score 52/100 · grade D**  
 ![health](https://img.shields.io/badge/health-52%2F100-orange)  
-_2026-12-14T05:11Z · window 90 days · 21 API calls_
+_2026-12-21T04:17Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 20.9/25 | `████████░░` |
+| Activity | 21.2/25 | `████████░░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
-| CI & dependency updates | 8.7/15 | `██████░░░░` |
+| CI & dependency updates | 9/15 | `██████░░░░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
 ## Findings
 
-- 🟠 CI success rate on default branch only 44%.
+- 🟠 CI success rate on default branch only 50%.
+- 🟠 Bus factor 1: one person made most commits this year.
 - 🟡 Missing contributing.
 - 🟡 Missing code of conduct.
 - 🟡 Missing issue template.
@@ -30,8 +31,8 @@ _2026-12-14T05:11Z · window 90 days · 21 API calls_
 |---|---|
 | Stars / forks | 0 / 0 |
 | Language · licence | HTML · MIT |
-| Days since last push | 7.02 |
-| Commits (90 d / 365 d) | 9 / 9 |
+| Days since last push | 6.96 |
+| Commits (90 d / 365 d) | 10 / 10 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -39,7 +40,7 @@ _2026-12-14T05:11Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 9 runs) | 2 · 44% |
+| Workflows · CI success (last 10 runs) | 2 · 50% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 
